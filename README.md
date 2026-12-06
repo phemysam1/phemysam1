@@ -20,9 +20,3 @@ I'm a **Backend Systems Engineer** passionate about designing, building, and sca
 - **Infrastructure & DevOps:** Docker, Kubernetes, AWS / GCP, CI/CD, Linux
 
 ---
-
-### 📊 GitHub Stats
-
-![phemysam1's GitHub Stats](https://github-readme-stats.vercel.app/api?username=phemysam1&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=phemysam1&layout=compact&theme=tokyonight)
